@@ -1,0 +1,52 @@
+============================================================
+             ART EXHIBITION MANAGEMENT SYSTEM
+============================================================
+The Museum of Modern Art (MoMA) | New York, USA | Catalog entries: 5
+Educational catalog; not a live exhibition schedule.
+
+--- REGISTERED ARTISTS ---
+Vincent van Gogh (Dutch, born 1853)
+Pablo Picasso (Spanish, born 1881)
+Salvador Dalí (Spanish, born 1904)
+Frida Kahlo (Mexican, born 1907)
+
+--- ARTWORK CATALOG ---
+[472.1941] The Starry Night (1889) | Vincent van Gogh | Oil on canvas | 73.7 x 92.1 cm
+[581.1998] The Olive Trees (1889) | Vincent van Gogh | Oil on canvas | 72.6 x 91.4 cm
+[333.1939] Les Demoiselles d'Avignon (1907) | Pablo Picasso | Oil on canvas | 243.9 x 233.7 cm
+[162.1934] The Persistence of Memory (1931) | Salvador Dalí | Oil on canvas | 24.1 x 33.0 cm
+[3.1943] Self-Portrait with Cropped Hair (1940) | Frida Kahlo | Oil on canvas | 40.0 x 27.9 cm
+
+--- OBJECT COMPARISONS ---
+The Starry Night is older than The Persistence of Memory by 42 years.
+The Starry Night and The Olive Trees were created in the same year (1889).
+Les Demoiselles d'Avignon (56999.43 cm^2) is larger than The Persistence of Memory (795.30 cm^2).
+The Starry Night and The Olive Trees share an artist: true
+The Starry Night and Self-Portrait with Cropped Hair share an artist: false
+Same Java reference: false
+Same museum artwork: true
+
+--- CATALOG SEARCH ---
+Object no. 3.1943: [3.1943] Self-Portrait with Cropped Hair (1940) | Frida Kahlo | Oil on canvas | 40.0 x 27.9 cm
+Works by Vincent van Gogh:
+[472.1941] The Starry Night (1889) | Vincent van Gogh | Oil on canvas | 73.7 x 92.1 cm
+[581.1998] The Olive Trees (1889) | Vincent van Gogh | Oil on canvas | 72.6 x 91.4 cm
+
+--- CHRONOLOGICAL CATALOG ---
+[581.1998] The Olive Trees (1889) | Vincent van Gogh | Oil on canvas | 72.6 x 91.4 cm
+[472.1941] The Starry Night (1889) | Vincent van Gogh | Oil on canvas | 73.7 x 92.1 cm
+[333.1939] Les Demoiselles d'Avignon (1907) | Pablo Picasso | Oil on canvas | 243.9 x 233.7 cm
+[162.1934] The Persistence of Memory (1931) | Salvador Dalí | Oil on canvas | 24.1 x 33.0 cm
+[3.1943] Self-Portrait with Cropped Hair (1940) | Frida Kahlo | Oil on canvas | 40.0 x 27.9 cm
+
+--- COLLECTION SUMMARY ---
+Catalog entries: 5
+Largest canvas: Les Demoiselles d'Avignon (56999.43 cm^2)
+
+--- CATALOG MANAGEMENT ---
+Duplicate record accepted: false
+Remove The Olive Trees: true
+Entries after removal: 4
+Restore artwork: true
+Final catalog entries: 5
+============================================================

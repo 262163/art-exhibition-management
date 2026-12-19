@@ -1,0 +1,39 @@
+PASS: empty catalog
+PASS: empty catalog largest
+PASS: first addition
+PASS: second addition
+PASS: duplicate prevention
+PASS: correct count
+PASS: find existing record
+PASS: missing record
+PASS: artist matching
+PASS: different artist
+PASS: older comparison
+PASS: newer comparison
+PASS: same-year comparison
+PASS: area calculation
+PASS: area comparison
+PASS: largest artwork
+PASS: chronological sorting
+PASS: same artist
+PASS: different objects with equal ID
+PASS: distinct artwork IDs
+PASS: consistent hash code
+PASS: catalog list protected
+PASS: title setter/getter
+PASS: dimension setter
+PASS: gallery city setter
+PASS: artist setter
+PASS: negative dimension rejected
+PASS: NaN dimension rejected
+PASS: blank title rejected
+PASS: before birth rejected
+PASS: null artist rejected
+PASS: null artwork rejected
+PASS: removal works
+PASS: missing removal
+PASS: count after removal
+PASS: restore works
+PASS: sort changes order correctly
+
+All 37 checks passed.
